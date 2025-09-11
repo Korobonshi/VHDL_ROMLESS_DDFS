@@ -1,0 +1,20 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/add_abc/sim/add_abc.vhd" \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/add_ab/sim/add_ab.vhd" \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/mult_bx/sim/mult_bx.vhd" \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/mult_ax2/sim/mult_ax2.vhd" \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/mult_x2/sim/mult_x2.vhd" \
+
+vhdl2008 xil_defaultlib  \
+"../../../../Fast_Atan_Final.srcs/sources_1/new/DEC.vhd" \
+"../../../../Fast_Atan_Final.srcs/sources_1/new/ROM_A.vhd" \
+"../../../../Fast_Atan_Final.srcs/sources_1/new/ROM_B.vhd" \
+"../../../../Fast_Atan_Final.srcs/sources_1/new/ROM_C.vhd" \
+"../../../../Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd" \
+
+vhdl xil_defaultlib  \
+"../../../../Fast_Atan_Final.srcs/sim_1/new/TB_TOP_MAIN_LENGKAP.vhd" \
+
+# Do not sort compile order
+nosort

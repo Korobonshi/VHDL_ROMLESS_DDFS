@@ -1,0 +1,261 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Aug 21 08:00:14 2025
+# Process ID         : 8016
+# Current directory  : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1
+# Command line       : vivado.exe -log mult_bx.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mult_bx.tcl
+# Log file           : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1/mult_bx.vds
+# Journal file       : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1\vivado.jou
+# Running On         : DESKTOP-BEQKE54
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : AMD Ryzen 3 3300U with Radeon Vega Mobile Gfx  
+# CPU Frequency      : 2096 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 3667 MB
+# Swap memory        : 6287 MB
+# Total Virtual      : 9954 MB
+# Available Virtual  : 2134 MB
+#-----------------------------------------------------------
+source mult_bx.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:10 . Memory (MB): peak = 492.770 ; gain = 213.016
+Command: synth_design -top mult_bx -part xc7a100tcsg324-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 12652
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1197.770 ; gain = 491.613
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'mult_bx' [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:68]
+WARNING: [Synth 8-5640] Port 'zero_detect' is missing in component declaration [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:71]
+WARNING: [Synth 8-5640] Port 'pcasc' is missing in component declaration [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:71]
+WARNING: [Synth 8-5640] Port 'pcasc_ext' is missing in component declaration [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:71]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_MODEL_TYPE bound to: 0 - type: integer 
+	Parameter C_OPTIMIZE_GOAL bound to: 1 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: artix7 - type: string 
+	Parameter C_HAS_CE bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_A_WIDTH bound to: 22 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_WIDTH bound to: 18 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_OUT_HIGH bound to: 39 - type: integer 
+	Parameter C_OUT_LOW bound to: 0 - type: integer 
+	Parameter C_MULT_TYPE bound to: 0 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_CCM_IMP bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 10000001 - type: string 
+	Parameter C_HAS_ZERO_DETECT bound to: 0 - type: integer 
+	Parameter C_ROUND_OUTPUT bound to: 0 - type: integer 
+	Parameter C_ROUND_PT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'mult_gen_v12_0_23' declared at 'e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/hdl/mult_gen_v12_0_vh_rfs.vhd:21527' bound to instance 'U0' of component 'mult_gen_v12_0_23' [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:125]
+INFO: [Synth 8-256] done synthesizing module 'mult_bx' (0#1) [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/synth/mult_bx.vhd:68]
+WARNING: [Synth 8-7129] Port CE in module mult_gen_v12_0_23_viv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SCLR in module mult_gen_v12_0_23_viv is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:21 ; elapsed = 00:00:27 . Memory (MB): peak = 1343.953 ; gain = 637.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:27 . Memory (MB): peak = 1343.953 ; gain = 637.797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:27 . Memory (MB): peak = 1343.953 ; gain = 637.797
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 1343.953 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 630 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/mult_bx_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/mult_bx_ooc.xdc] for cell 'U0'
+Parsing XDC File [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1424.934 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 207 instances were transformed.
+  MULT_AND => LUT2: 207 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.160 . Memory (MB): peak = 1426.637 ; gain = 1.703
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:38 ; elapsed = 00:00:49 . Memory (MB): peak = 1426.637 ; gain = 720.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:38 ; elapsed = 00:00:49 . Memory (MB): peak = 1426.637 ; gain = 720.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:38 ; elapsed = 00:00:49 . Memory (MB): peak = 1426.637 ; gain = 720.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:39 ; elapsed = 00:00:50 . Memory (MB): peak = 1426.637 ; gain = 720.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port CE in module mult_gen_v12_0_23_viv is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SCLR in module mult_gen_v12_0_23_viv is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:44 ; elapsed = 00:00:55 . Memory (MB): peak = 1426.637 ; gain = 720.480
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:54 ; elapsed = 00:01:06 . Memory (MB): peak = 1517.340 ; gain = 811.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:01:07 . Memory (MB): peak = 1518.551 ; gain = 812.395
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:55 ; elapsed = 00:01:07 . Memory (MB): peak = 1528.461 ; gain = 822.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:05 ; elapsed = 00:01:19 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:05 ; elapsed = 00:01:19 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:05 ; elapsed = 00:01:19 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:05 ; elapsed = 00:01:20 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:05 ; elapsed = 00:01:20 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:05 ; elapsed = 00:01:20 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    52|
+|2     |LUT1     |     7|
+|3     |LUT2     |   211|
+|4     |LUT3     |    18|
+|5     |LUT4     |   189|
+|6     |MULT_AND |   207|
+|7     |MUXCY    |   207|
+|8     |XORCY    |   216|
+|9     |FDRE     |    40|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:05 ; elapsed = 00:01:20 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 3 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:39 ; elapsed = 00:01:14 . Memory (MB): peak = 1760.516 ; gain = 971.676
+Synthesis Optimization Complete : Time (s): cpu = 00:01:05 ; elapsed = 00:01:20 . Memory (MB): peak = 1760.516 ; gain = 1054.359
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.035 . Memory (MB): peak = 1760.516 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 682 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'mult_bx' is not ideal for floorplanning, since the cellview 'luts' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1763.277 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 261 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 54 instances
+  MULT_AND => LUT2: 207 instances
+
+Synth Design complete | Checksum: 882db5f6
+INFO: [Common 17-83] Releasing license: Synthesis
+20 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:12 ; elapsed = 00:01:34 . Memory (MB): peak = 1763.277 ; gain = 1259.438
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.045 . Memory (MB): peak = 1763.277 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1/mult_bx.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP mult_bx, cache-ID = cc4156743d4b21c5
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1763.277 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_bx_synth_1/mult_bx.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file mult_bx_utilization_synth.rpt -pb mult_bx_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 21 08:02:19 2025...

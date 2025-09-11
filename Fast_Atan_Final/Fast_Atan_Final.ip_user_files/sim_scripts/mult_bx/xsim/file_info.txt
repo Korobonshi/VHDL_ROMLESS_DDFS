@@ -1,0 +1,1 @@
+mult_bx.vhd,vhdl,xil_defaultlib,../../../../Fast_Atan_Final.gen/sources_1/ip/mult_bx/sim/mult_bx.vhd,incdir="D:/2025.1/Vivado/data/rsb/busdef"

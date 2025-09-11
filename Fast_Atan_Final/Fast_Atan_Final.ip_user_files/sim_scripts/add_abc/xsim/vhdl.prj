@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../../Fast_Atan_Final.gen/sources_1/ip/add_abc/sim/add_abc.vhd" \
+
+# Do not sort compile order
+nosort

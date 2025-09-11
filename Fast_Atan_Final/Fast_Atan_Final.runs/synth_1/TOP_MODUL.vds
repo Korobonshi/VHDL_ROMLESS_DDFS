@@ -1,0 +1,369 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Aug 21 08:06:28 2025
+# Process ID         : 9744
+# Current directory  : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1
+# Command line       : vivado.exe -log TOP_MODUL.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source TOP_MODUL.tcl
+# Log file           : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/TOP_MODUL.vds
+# Journal file       : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-BEQKE54
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : AMD Ryzen 3 3300U with Radeon Vega Mobile Gfx  
+# CPU Frequency      : 2096 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 3667 MB
+# Swap memory        : 6488 MB
+# Total Virtual      : 10156 MB
+# Available Virtual  : 2149 MB
+#-----------------------------------------------------------
+source TOP_MODUL.tcl -notrace
+create_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:10 . Memory (MB): peak = 492.258 ; gain = 213.543
+Command: read_checkpoint -auto_incremental -incremental E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/utils_1/imports/synth_1/TOP_MAIN.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/utils_1/imports/synth_1/TOP_MAIN.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top TOP_MODUL -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+WARNING: [Vivado_Tcl 4-1809] The reference checkpoint is from an old version of Vivado; A full resynthesis flow will be run
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 11536
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1200.332 ; gain = 493.551
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'TOP_MODUL' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:35]
+INFO: [Synth 8-3491] module 'UART_RX' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_RX4BYTE.vhd:5' bound to instance 'UART_RXCTL' of component 'UART_RX' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:89]
+INFO: [Synth 8-638] synthesizing module 'UART_RX' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_RX4BYTE.vhd:15]
+INFO: [Synth 8-256] done synthesizing module 'UART_RX' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_RX4BYTE.vhd:15]
+INFO: [Synth 8-3491] module 'TOP_MAIN' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:26' bound to instance 'FAST_ATAN' of component 'TOP_MAIN' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:98]
+INFO: [Synth 8-638] synthesizing module 'TOP_MAIN' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:35]
+INFO: [Synth 8-3491] module 'dec' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/DEC.vhd:34' bound to instance 'Decoder_inst' of component 'dec' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:193]
+INFO: [Synth 8-638] synthesizing module 'dec' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/DEC.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'dec' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/DEC.vhd:43]
+INFO: [Synth 8-3491] module 'ROM_a' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_A.vhd:5' bound to instance 'ROM_a_inst' of component 'ROM_a' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:200]
+INFO: [Synth 8-638] synthesizing module 'ROM_a' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_A.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'ROM_a' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_A.vhd:12]
+INFO: [Synth 8-3491] module 'ROM_b' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_B.vhd:5' bound to instance 'ROM_b_inst' of component 'ROM_b' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:205]
+INFO: [Synth 8-638] synthesizing module 'ROM_b' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_B.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'ROM_b' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_B.vhd:12]
+INFO: [Synth 8-3491] module 'ROM_c' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_C.vhd:5' bound to instance 'ROM_c_inst' of component 'ROM_c' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:210]
+INFO: [Synth 8-638] synthesizing module 'ROM_c' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_C.vhd:12]
+INFO: [Synth 8-256] done synthesizing module 'ROM_c' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/ROM_C.vhd:12]
+INFO: [Synth 8-3491] module 'mult_x2' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_x2_stub.vhdl:6' bound to instance 'mult_x_squared' of component 'mult_x2' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:215]
+INFO: [Synth 8-638] synthesizing module 'mult_x2' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_x2_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'mult_ax2' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_ax2_stub.vhdl:6' bound to instance 'mult_ax_squared' of component 'mult_ax2' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:223]
+INFO: [Synth 8-638] synthesizing module 'mult_ax2' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_ax2_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'mult_bx' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_bx_stub.vhdl:6' bound to instance 'mult_bx_squared' of component 'mult_bx' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:231]
+INFO: [Synth 8-638] synthesizing module 'mult_bx' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/mult_bx_stub.vhdl:22]
+INFO: [Synth 8-3491] module 'add_ab' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/add_ab_stub.vhdl:6' bound to instance 'add_ab_inst' of component 'add_ab' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:243]
+INFO: [Synth 8-638] synthesizing module 'add_ab' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/add_ab_stub.vhdl:23]
+INFO: [Synth 8-3491] module 'add_abc' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/add_abc_stub.vhdl:6' bound to instance 'add_abc_inst' of component 'add_abc' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:252]
+INFO: [Synth 8-638] synthesizing module 'add_abc' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/.Xil/Vivado-9744-DESKTOP-BEQKE54/realtime/add_abc_stub.vhdl:23]
+INFO: [Synth 8-256] done synthesizing module 'TOP_MAIN' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:35]
+INFO: [Synth 8-3491] module 'UART_TX' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_TX_4BYTE.vhd:5' bound to instance 'UART_TXCTL' of component 'UART_TX' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:106]
+INFO: [Synth 8-638] synthesizing module 'UART_TX' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_TX_4BYTE.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'UART_TX' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/imports/new/UART_TX_4BYTE.vhd:16]
+INFO: [Synth 8-3491] module 'FSM_CONTROLLER' declared at 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/FSM_CONTROLLER.vhd:31' bound to instance 'SYSTEM_CONTROLLER' of component 'FSM_CONTROLLER' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:116]
+INFO: [Synth 8-638] synthesizing module 'FSM_CONTROLLER' [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/FSM_CONTROLLER.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'FSM_CONTROLLER' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/FSM_CONTROLLER.vhd:43]
+INFO: [Synth 8-256] done synthesizing module 'TOP_MODUL' (0#1) [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MODUL.vhd:35]
+WARNING: [Synth 8-7129] Port rx_data[23] in module FSM_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx_data[22] in module FSM_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx_data[21] in module FSM_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx_data[20] in module FSM_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx_data[19] in module FSM_CONTROLLER is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rx_data[18] in module FSM_CONTROLLER is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1313.086 ; gain = 606.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1313.086 ; gain = 606.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1313.086 ; gain = 606.305
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1313.086 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/add_abc/add_abc/add_abc_in_context.xdc] for cell 'FAST_ATAN/add_abc_inst'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/add_abc/add_abc/add_abc_in_context.xdc] for cell 'FAST_ATAN/add_abc_inst'
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/add_ab/add_ab/add_ab_in_context.xdc] for cell 'FAST_ATAN/add_ab_inst'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/add_ab/add_ab/add_ab_in_context.xdc] for cell 'FAST_ATAN/add_ab_inst'
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/mult_bx/mult_bx_in_context.xdc] for cell 'FAST_ATAN/mult_bx_squared'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_bx/mult_bx/mult_bx_in_context.xdc] for cell 'FAST_ATAN/mult_bx_squared'
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_ax2/mult_ax2/mult_ax2_in_context.xdc] for cell 'FAST_ATAN/mult_ax_squared'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_ax2/mult_ax2/mult_ax2_in_context.xdc] for cell 'FAST_ATAN/mult_ax_squared'
+Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_x2/mult_x2/mult_x2_in_context.xdc] for cell 'FAST_ATAN/mult_x_squared'
+Finished Parsing XDC File [e:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.gen/sources_1/ip/mult_x2/mult_x2/mult_x2_in_context.xdc] for cell 'FAST_ATAN/mult_x_squared'
+Parsing XDC File [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/constrs_1/imports/coret-coretan/Nexys-4-Master.xdc]
+Finished Parsing XDC File [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/constrs_1/imports/coret-coretan/Nexys-4-Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/constrs_1/imports/coret-coretan/Nexys-4-Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/TOP_MODUL_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/TOP_MODUL_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1382.109 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.039 . Memory (MB): peak = 1382.109 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '100.000' specified during out-of-context synthesis of instance 'FAST_ATAN/mult_ax_squared' at clock pin 'CLK' is different from the actual clock period '10.882', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '100.000' specified during out-of-context synthesis of instance 'FAST_ATAN/mult_bx_squared' at clock pin 'CLK' is different from the actual clock period '10.882', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '100.000' specified during out-of-context synthesis of instance 'FAST_ATAN/mult_x_squared' at clock pin 'CLK' is different from the actual clock period '10.882', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 1386.113 ; gain = 679.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 1386.113 ; gain = 679.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:35 . Memory (MB): peak = 1386.113 ; gain = 679.332
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'UART_RX'
+WARNING: [Synth 8-3936] Found unconnected internal register 'out_reg_reg' and it is trimmed from '60' to '47' bits. [E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.srcs/sources_1/new/TOP_MAIN.vhd:187]
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'UART_TX'
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'FSM_CONTROLLER'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              001 |                               00
+               load_byte |                              010 |                               01
+               send_bits |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'UART_TX'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              000 |                              000
+            process_data |                              001 |                              001
+            wait_process |                              010 |                              010
+                    send |                              011 |                              011
+                 wait_tx |                              100 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'sequential' in module 'FSM_CONTROLLER'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:31 ; elapsed = 00:00:37 . Memory (MB): peak = 1386.113 ; gain = 679.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   10 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               47 Bit    Registers := 1     
+	               24 Bit    Registers := 2     
+	               22 Bit    Registers := 8     
+	               18 Bit    Registers := 5     
+	               10 Bit    Registers := 3     
+	                8 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   24 Bit        Muxes := 1     
+	   2 Input   22 Bit        Muxes := 2     
+	   2 Input   20 Bit        Muxes := 1     
+	  15 Input   20 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 1     
+	   6 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 12    
+	   3 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 29    
+	   4 Input    2 Bit        Muxes := 5     
+	   3 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 12    
+	   4 Input    1 Bit        Muxes := 1     
+	   6 Input    1 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:37 ; elapsed = 00:00:46 . Memory (MB): peak = 1386.113 ; gain = 679.332
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:50 ; elapsed = 00:00:59 . Memory (MB): peak = 1523.539 ; gain = 816.758
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:51 ; elapsed = 00:01:01 . Memory (MB): peak = 1557.965 ; gain = 851.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:01:01 . Memory (MB): peak = 1557.965 ; gain = 851.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:05 ; elapsed = 00:01:36 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:06 ; elapsed = 00:01:36 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:06 ; elapsed = 00:01:37 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:06 ; elapsed = 00:01:37 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:06 ; elapsed = 00:01:37 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:06 ; elapsed = 00:01:37 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                   | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|TOP_MODUL   | FAST_ATAN/rom_c_d4_reg[21] | 4      | 19    | YES          | NO                 | YES               | 19     | 0       | 
++------------+----------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |mult_x2       |         1|
+|2     |mult_ax2      |         1|
+|3     |mult_bx       |         1|
+|4     |add_ab        |         1|
+|5     |add_abc       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |add_ab_bbox   |     1|
+|2     |add_abc_bbox  |     1|
+|3     |mult_ax2_bbox |     1|
+|4     |mult_bx_bbox  |     1|
+|5     |mult_x2_bbox  |     1|
+|6     |BUFG          |     1|
+|7     |LUT1          |     2|
+|8     |LUT2          |    29|
+|9     |LUT3          |    28|
+|10    |LUT4          |    81|
+|11    |LUT5          |    29|
+|12    |LUT6          |    45|
+|13    |SRL16E        |    19|
+|14    |FDCE          |   267|
+|15    |FDPE          |    10|
+|16    |FDRE          |    37|
+|17    |IBUF          |     3|
+|18    |OBUF          |     1|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:06 ; elapsed = 00:01:37 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:48 ; elapsed = 00:01:34 . Memory (MB): peak = 1770.328 ; gain = 990.520
+Synthesis Optimization Complete : Time (s): cpu = 00:01:06 ; elapsed = 00:01:39 . Memory (MB): peak = 1770.328 ; gain = 1063.547
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 1779.562 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1783.191 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 9f4f0ceb
+INFO: [Common 17-83] Releasing license: Synthesis
+60 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:13 ; elapsed = 00:01:58 . Memory (MB): peak = 1783.191 ; gain = 1280.000
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 1783.191 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/synth_1/TOP_MODUL.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file TOP_MODUL_utilization_synth.rpt -pb TOP_MODUL_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Aug 21 08:08:52 2025...

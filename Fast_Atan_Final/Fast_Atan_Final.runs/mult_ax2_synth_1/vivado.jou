@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Aug 21 08:02:29 2025
+# Process ID         : 12360
+# Current directory  : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_ax2_synth_1
+# Command line       : vivado.exe -log mult_ax2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mult_ax2.tcl
+# Log file           : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_ax2_synth_1/mult_ax2.vds
+# Journal file       : E:/BACKUP/SKRIPSI/coret-coretan/Fast_Atan_Final/Fast_Atan_Final.runs/mult_ax2_synth_1\vivado.jou
+# Running On         : DESKTOP-BEQKE54
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : AMD Ryzen 3 3300U with Radeon Vega Mobile Gfx  
+# CPU Frequency      : 2096 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 3667 MB
+# Swap memory        : 6484 MB
+# Total Virtual      : 10152 MB
+# Available Virtual  : 2094 MB
+#-----------------------------------------------------------
+source mult_ax2.tcl -notrace
