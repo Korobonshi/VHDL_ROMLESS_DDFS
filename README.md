@@ -10,4 +10,5 @@ NB: ROMLESS DDFS is in a folder called Fast_Atan_Final, while "DDFS_sederhana" i
 
 ## Don't forget to see my other VHDL topic
 https://github.com/Korobonshi/VHDL_Learning
+
 https://github.com/Korobonshi/PWM_GENERATOR
