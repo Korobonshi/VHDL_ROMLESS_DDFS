@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../DDFS_sederhana.srcs/sources_1/new/DDFS_main.vhd" \
+"../../../../DDFS_sederhana.srcs/sim_1/new/DDFS_TB.vhd" \
+
+# Do not sort compile order
+nosort
